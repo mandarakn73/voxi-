@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Voxi+ — Voice Shopping</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#08090d;--bg2:#0d1017;--bg3:#131720;
+  --accent:#00e5ff;--accent2:#7c4dff;--accent3:#ff6b6b;
+  --text:#eef0f8;--text2:#8b92a8;
+  --border:rgba(255,255,255,0.07);
+  --card:#0f1420;--radius:14px;
+  --shadow:0 8px 32px rgba(0,0,0,0.4);
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--accent2);border-radius:99px}
+
+/* NAVBAR */
+.navbar{
+  position:sticky;top:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 28px;height:62px;
+  background:rgba(8,9,13,0.88);backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border);
+}
+.logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.4rem;color:var(--accent);letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.logo-sub{color:var(--text2);font-weight:400;font-size:.78rem;margin-top:3px}
+.nav-right{display:flex;align-items:center;gap:12px}
+.lang-btns{display:flex;gap:6px}
+.lang-btn{padding:5px 13px;border-radius:99px;font-size:.75rem;font-weight:600;cursor:pointer;border:1.5px solid var(--border);background:transparent;color:var(--text2);transition:all .2s;font-family:'DM Sans',sans-serif}
+.lang-btn.active{background:var(--accent);color:#08090d;border-color:var(--accent)}
+.lang-btn:hover:not(.active){border-color:var(--accent);color:var(--accent)}
+.cart-nav-btn{position:relative;background:var(--card);border:1.5px solid var(--border);border-radius:10px;padding:8px 16px;cursor:pointer;display:flex;align-items:center;gap:8px;color:var(--text);font-size:.82rem;font-family:'DM Sans',sans-serif;transition:all .2s}
+.cart-nav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.nav-cnt{position:absolute;top:-7px;right:-7px;background:var(--accent3);color:#fff;font-size:.62rem;font-weight:700;width:18px;height:18px;border-radius:50%;display:none;align-items:center;justify-content:center}
+
+/* LAYOUT */
+.app{display:grid;grid-template-columns:1fr 360px;min-height:calc(100vh - 62px)}
+.left{padding:28px;overflow-y:auto}
+.right{border-left:1px solid var(--border);background:var(--bg2);position:sticky;top:62px;height:calc(100vh - 62px);overflow-y:auto;display:flex;flex-direction:column}
+
+/* HERO */
+.hero{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:26px;margin-bottom:24px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-60px;right:-60px;width:200px;height:200px;background:radial-gradient(circle,rgba(0,229,255,.07) 0%,transparent 70%);pointer-events:none}
+.hero-top{display:flex;align-items:center;gap:20px;margin-bottom:18px}
+.voice-wrap{position:relative;flex-shrink:0}
+.vring{position:absolute;border-radius:50%;border:1.5px solid rgba(0,229,255,.18);animation:rexp 2.5s ease-out infinite;pointer-events:none}
+.vring:nth-child(1){width:80px;height:80px;top:-6px;left:-6px;animation-delay:0s}
+.vring:nth-child(2){width:96px;height:96px;top:-14px;left:-14px;animation-delay:.6s}
+.vring:nth-child(3){width:112px;height:112px;top:-22px;left:-22px;animation-delay:1.2s}
+@keyframes rexp{0%{transform:scale(.9);opacity:.7}100%{transform:scale(1.15);opacity:0}}
+.voice-btn{width:68px;height:68px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1.6rem;transition:all .2s;box-shadow:0 0 24px rgba(0,229,255,.25);position:relative;z-index:1}
+.voice-btn:hover{transform:scale(1.07);box-shadow:0 0 36px rgba(0,229,255,.4)}
+.voice-btn.listening{background:linear-gradient(135deg,#ff4444,#ff6b6b);box-shadow:0 0 36px rgba(255,68,68,.4);animation:pred .8s ease-in-out infinite alternate}
+@keyframes pred{0%{box-shadow:0 0 20px rgba(255,68,68,.3)}100%{box-shadow:0 0 40px rgba(255,68,68,.6)}}
+.hero-info{flex:1}
+.hero-title{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:4px}
+.hero-sub{font-size:.77rem;color:var(--text2);line-height:1.5}
+.status-row{display:flex;align-items:center;gap:7px;margin-top:8px}
+.sdot{width:7px;height:7px;border-radius:50%;background:#2dd55b;animation:blink 2s infinite;flex-shrink:0}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.slabel{font-size:.72rem;color:var(--text2)}
+.waveform{display:flex;align-items:center;justify-content:center;gap:3px;height:28px;margin-bottom:12px;opacity:0;transition:opacity .3s}
+.waveform.active{opacity:1}
+.wb{width:3px;border-radius:99px;background:var(--accent);animation:wv .8s ease-in-out infinite alternate}
+.wb:nth-child(1){height:8px;animation-delay:0s}.wb:nth-child(2){height:16px;animation-delay:.1s}
+.wb:nth-child(3){height:24px;animation-delay:.2s}.wb:nth-child(4){height:18px;animation-delay:.3s}
+.wb:nth-child(5){height:12px;animation-delay:.4s}.wb:nth-child(6){height:22px;animation-delay:.5s}
+.wb:nth-child(7){height:14px;animation-delay:.6s}.wb:nth-child(8){height:20px;animation-delay:.7s}
+@keyframes wv{0%{transform:scaleY(.4);opacity:.6}100%{transform:scaleY(1);opacity:1}}
+.tbox{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:11px 14px;font-size:.82rem;color:var(--text2);min-height:38px;margin-bottom:8px;transition:border-color .2s;line-height:1.5}
+.tbox.on{color:var(--text);border-color:rgba(0,229,255,.2)}
+.rbox{background:linear-gradient(135deg,rgba(0,229,255,.06),rgba(124,77,255,.06));border:1px solid rgba(0,229,255,.15);border-radius:10px;padding:11px 14px;font-size:.82rem;color:var(--accent);min-height:38px;display:none;line-height:1.5}
+.rbox.show{display:block}
+.qlabel{font-size:.72rem;color:var(--text2);margin-bottom:8px;margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{padding:5px 12px;border-radius:99px;font-size:.73rem;background:var(--bg3);border:1px solid var(--border);color:var(--text2);cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif}
+.chip:hover{background:rgba(0,229,255,.1);border-color:var(--accent);color:var(--accent)}
+
+/* PRODUCTS */
+.sec-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.sec-title{font-family:'Syne',sans-serif;font-size:1rem;font-weight:700}
+.sbar{background:var(--card);border:1.5px solid var(--border);border-radius:10px;padding:7px 14px;color:var(--text);font-size:.8rem;font-family:'DM Sans',sans-serif;outline:none;width:200px;transition:border-color .2s}
+.sbar:focus{border-color:var(--accent)}
+.sbar::placeholder{color:var(--text2)}
+.cpills{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
+.cpill{padding:5px 14px;border-radius:99px;font-size:.73rem;font-weight:500;background:var(--card);border:1px solid var(--border);color:var(--text2);cursor:pointer;transition:all .2s;white-space:nowrap}
+.cpill.active{background:var(--accent2);border-color:var(--accent2);color:#fff}
+.cpill:hover:not(.active){border-color:var(--accent2);color:var(--accent2)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:14px}
+.pcard{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;transition:all .22s;cursor:pointer;position:relative}
+.pcard:hover{border-color:rgba(0,229,255,.3);transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,.5)}
+.pimg-wrap{width:100%;height:110px;background:var(--bg3);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.pimg{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.pcard:hover .pimg{transform:scale(1.06)}
+.pemoji{font-size:2.6rem}
+.pbadge{position:absolute;top:7px;left:7px;font-size:.58rem;font-weight:700;padding:2px 7px;border-radius:99px;letter-spacing:.04em}
+.b-hot{background:rgba(255,107,107,.18);color:var(--accent3);border:1px solid rgba(255,107,107,.3)}
+.b-new{background:rgba(0,229,255,.18);color:var(--accent);border:1px solid rgba(0,229,255,.3)}
+.pbody{padding:10px 10px 12px}
+.pname{font-size:.78rem;font-weight:500;color:var(--text);line-height:1.35;margin-bottom:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pbrand{font-size:.67rem;color:var(--text2);margin-bottom:5px}
+.prating{font-size:.63rem;color:#f5c518;margin-bottom:4px}
+.pfooter{display:flex;align-items:center;justify-content:space-between}
+.pprice{font-family:'Syne',sans-serif;font-size:.9rem;font-weight:700;color:var(--accent)}
+.padd{width:26px;height:26px;border-radius:8px;background:rgba(0,229,255,.12);border:1px solid rgba(0,229,255,.2);color:var(--accent);font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.padd:hover{background:var(--accent);color:#08090d}
+.sk{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+.sk-img{height:110px;background:linear-gradient(90deg,#161921 25%,#1e2230 50%,#161921 75%);background-size:200%;animation:sh 1.4s infinite}
+.sk-b{padding:10px}
+.sk-l{height:10px;border-radius:4px;background:linear-gradient(90deg,#161921 25%,#1e2230 50%,#161921 75%);background-size:200%;animation:sh 1.4s infinite;margin-bottom:7px}
+.sk-l.s{width:60%}
+@keyframes sh{0%{background-position:200% 0}100%{background-position:-200% 0}}
+
+/* CART */
+.cart-inner{display:flex;flex-direction:column;height:100%}
+.cart-head{padding:18px 20px 14px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.cart-title{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem}
+.clr-btn{font-size:.72rem;color:var(--text2);cursor:pointer;background:none;border:none;font-family:'DM Sans',sans-serif;transition:color .2s}
+.clr-btn:hover{color:var(--accent3)}
+.cart-items{flex:1;overflow-y:auto;padding:12px 16px}
+.cempty{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:10px;color:var(--text2);font-size:.82rem;text-align:center;padding:20px}
+.cempty-icon{font-size:2.4rem;opacity:.4}
+.citem{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--border)}
+.citem:last-child{border-bottom:none}
+.cimg{width:44px;height:44px;border-radius:8px;object-fit:cover;background:var(--bg3);flex-shrink:0}
+.cemoji-box{width:44px;height:44px;border-radius:8px;background:var(--bg3);display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0}
+.cinfo{flex:1;min-width:0}
+.cname{font-size:.77rem;font-weight:500;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cbrand{font-size:.67rem;color:var(--text2)}
+.cright{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0}
+.cprice{font-family:'Syne',sans-serif;font-size:.82rem;font-weight:700;color:var(--accent)}
+.cqty{display:flex;align-items:center;gap:5px}
+.qbtn{width:20px;height:20px;border-radius:5px;background:var(--bg3);border:1px solid var(--border);color:var(--text2);font-size:.75rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .15s}
+.qbtn:hover{background:var(--accent);color:#08090d;border-color:var(--accent)}
+.qnum{font-size:.75rem;color:var(--text);min-width:14px;text-align:center}
+.cart-foot{padding:16px;border-top:1px solid var(--border);flex-shrink:0}
+.totals{margin-bottom:12px}
+.trow{display:flex;justify-content:space-between;font-size:.77rem;color:var(--text2);margin-bottom:5px}
+.trow.grand{font-family:'Syne',sans-serif;font-size:1rem;font-weight:700;color:var(--text);margin-top:8px;padding-top:8px;border-top:1px solid var(--border)}
+.obtn{width:100%;padding:13px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent2));border:none;color:#08090d;font-weight:700;font-size:.88rem;font-family:'Syne',sans-serif;cursor:pointer;transition:all .2s;letter-spacing:.02em}
+.obtn:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(0,229,255,.3)}
+.obtn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+
+/* TOAST */
+.twrap{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:999;display:flex;flex-direction:column;gap:8px;align-items:center}
+.toast{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 18px;font-size:.8rem;color:var(--text);box-shadow:var(--shadow);animation:tin .3s ease,tout .3s ease 2.5s forwards;max-width:320px;text-align:center}
+.toast.ok{border-color:rgba(0,229,255,.3);color:var(--accent)}
+.toast.err{border-color:rgba(255,107,107,.3);color:var(--accent3)}
+@keyframes tin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes tout{from{opacity:1}to{opacity:0;pointer-events:none}}
+
+/* MODAL */
+.moverlay{position:fixed;inset:0;background:rgba(0,0,0,.75);backdrop-filter:blur(8px);z-index:200;display:none;align-items:center;justify-content:center}
+.moverlay.show{display:flex}
+.modal{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:36px;max-width:380px;width:90%;text-align:center;animation:min .3s ease}
+@keyframes min{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+.micon{font-size:3rem;margin-bottom:12px}
+.mtitle{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:var(--text);margin-bottom:8px}
+.msub{font-size:.82rem;color:var(--text2);margin-bottom:18px;line-height:1.6}
+.moid{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:10px 16px;font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;color:var(--accent);margin-bottom:20px;letter-spacing:.06em}
+.mclose{padding:11px 28px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));border:none;color:#08090d;font-weight:700;font-size:.88rem;font-family:'Syne',sans-serif;cursor:pointer;transition:all .2s}
+.mclose:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(0,229,255,.3)}
+
+@media(max-width:768px){.app{grid-template-columns:1fr}.right{display:none}}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">🎤 Voxi+ <span class="logo-sub">Voice Shopping</span></div>
+  <div class="nav-right">
+    <div class="lang-btns">
+      <button class="lang-btn active" onclick="setLang('en',this)">EN</button>
+      <button class="lang-btn" onclick="setLang('hi',this)">हि</button>
+      <button class="lang-btn" onclick="setLang('kn',this)">ಕ</button>
+    </div>
+    <button class="cart-nav-btn">
+      🛒 Cart
+      <span class="nav-cnt" id="nav-cnt">0</span>
+    </button>
+  </div>
+</nav>
+
+<!-- APP -->
+<div class="app">
+
+  <!-- LEFT -->
+  <div class="left">
+
+    <!-- VOICE HERO -->
+    <div class="hero">
+      <div class="hero-top">
+        <div class="voice-wrap">
+          <div class="vring"></div><div class="vring"></div><div class="vring"></div>
+          <button class="voice-btn" id="voice-btn" onclick="toggleListen()">🎤</button>
+        </div>
+        <div class="hero-info">
+          <div class="hero-title">Speak your order</div>
+          <div class="hero-sub">Say "Add 2 tomatoes" or tap a language above to speak in Hindi or Kannada</div>
+          <div class="status-row">
+            <div class="sdot"></div>
+            <div class="slabel" id="slabel">Ready to listen</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="waveform" id="waveform">
+        <div class="wb"></div><div class="wb"></div><div class="wb"></div><div class="wb"></div>
+        <div class="wb"></div><div class="wb"></div><div class="wb"></div><div class="wb"></div>
+      </div>
+
+      <div class="tbox" id="tbox">Your speech will appear here...</div>
+      <div class="rbox" id="rbox"></div>
+
+      <div class="qlabel">Quick commands</div>
+      <div class="chips">
+        <div class="chip" onclick="sendText('Add 2 tomatoes')">🍅 Add tomatoes</div>
+        <div class="chip" onclick="sendText('Add milk')">🥛 Add milk</div>
+        <div class="chip" onclick="sendText('Add 3 apples')">🍎 Add apples</div>
+        <div class="chip" onclick="sendText('Add Maggi')">🍜 Add Maggi</div>
+        <div class="chip" onclick="sendText('Show my cart')">🛒 Show cart</div>
+        <div class="chip" onclick="sendText('What is the total')">💰 Total</div>
+        <div class="chip" onclick="sendText('Confirm order')">✅ Confirm</div>
+        <div class="chip" onclick="sendText('Clear cart')">🗑 Clear</div>
+      </div>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div class="sec-head">
+      <div class="sec-title">🛍 Products</div>
+      <input class="sbar" id="sbar" placeholder="🔍 Search..." oninput="onSearch(this.value)"/>
+    </div>
+    <div class="cpills" id="cpills">
+      <div class="cpill active" onclick="filterCat('',this)">All</div>
+    </div>
+    <div class="pgrid" id="pgrid">
+      <div class="sk"><div class="sk-img"></div><div class="sk-b"><div class="sk-l"></div><div class="sk-l s"></div></div></div>
+      <div class="sk"><div class="sk-img"></div><div class="sk-b"><div class="sk-l"></div><div class="sk-l s"></div></div></div>
+      <div class="sk"><div class="sk-img"></div><div class="sk-b"><div class="sk-l"></div><div class="sk-l s"></div></div></div>
+      <div class="sk"><div class="sk-img"></div><div class="sk-b"><div class="sk-l"></div><div class="sk-l s"></div></div></div>
+      <div class="sk"><div class="sk-img"></div><div class="sk-b"><div class="sk-l"></div><div class="sk-l s"></div></div></div>
+      <div class="sk"><div class="sk-img"></div><div class="sk-b"><div class="sk-l"></div><div class="sk-l s"></div></div></div>
+    </div>
+  </div>
+
+  <!-- RIGHT — CART -->
+  <div class="right">
+    <div class="cart-inner">
+      <div class="cart-head">
+        <div class="cart-title">🛒 Cart</div>
+        <button class="clr-btn" onclick="clearCart()">Clear all</button>
+      </div>
+      <div class="cart-items" id="cart-items">
+        <div class="cempty">
+          <div class="cempty-icon">🛒</div>
+          <div>Cart is empty</div>
+          <div style="font-size:.72rem;margin-top:4px">Speak a command or click + on a product</div>
+        </div>
+      </div>
+      <div class="cart-foot">
+        <div class="totals" id="totals" style="display:none">
+          <div class="trow"><span>Subtotal</span><span id="t-sub">₹0</span></div>
+          <div class="trow"><span>GST (5%)</span><span id="t-tax">₹0</span></div>
+          <div class="trow grand"><span>Total</span><span id="t-tot">₹0</span></div>
+        </div>
+        <button class="obtn" id="obtn" onclick="confirmOrder()" disabled>Place Order</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TOASTS -->
+<div class="twrap" id="twrap"></div>
+
+<!-- ORDER MODAL -->
+<div class="moverlay" id="modal">
+  <div class="modal">
+    <div class="micon">🎉</div>
+    <div class="mtitle">Order Placed!</div>
+    <div class="msub">Your order is confirmed. We'll deliver it to you shortly. Thank you for shopping with Voxi+!</div>
+    <div class="moid" id="modal-oid">VX-000000</div>
+    <button class="mclose" onclick="closeModal()">Continue Shopping</button>
+  </div>
+</div>
+
+<script>
+// ── CONFIG ──────────────────────────────────────────────────────────────────
+const API     = 'http://127.0.0.1:8001';
+const SESSION = 'voxi-' + Math.random().toString(36).slice(2, 9);
+
+let currentLang = 'en';
+let isListening = false;
+let recognition = null;
+let allProducts = [];
+let currentCat  = '';
+let cartState   = {};
+let searchTimer = null;
+
+// ── SPEECH RECOGNITION ──────────────────────────────────────────────────────
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+if (SR) {
+  recognition = new SR();
+  recognition.continuous     = false;
+  recognition.interimResults = true;
+  recognition.lang           = 'en-US';
+
+  recognition.onresult = (e) => {
+    const txt = Array.from(e.results).map(r => r[0].transcript).join('');
+    setTranscript(txt, !e.results[e.results.length - 1].isFinal);
+    if (e.results[e.results.length - 1].isFinal) {
+      stopListen();
+      processCommand(txt);
+    }
+  };
+  recognition.onerror = (e) => {
+    stopListen();
+    if (e.error !== 'no-speech') showToast('Mic error: ' + e.error, 'err');
+  };
+  recognition.onend = () => { if (isListening) stopListen(); };
+}
+
+// ── LANGUAGE ────────────────────────────────────────────────────────────────
+function setLang(lang, btn) {
+  currentLang = lang;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  if (recognition) {
+    recognition.lang = lang === 'hi' ? 'hi-IN' : lang === 'kn' ? 'kn-IN' : 'en-US';
+  }
+  const labels = { en: 'English mode 🇬🇧', hi: 'Hindi mode 🇮🇳', kn: 'Kannada mode' };
+  showToast(labels[lang] || 'Language switched', 'ok');
+}
+
+// ── LISTEN ──────────────────────────────────────────────────────────────────
+function toggleListen() {
+  if (!SR) { showToast('Speech recognition requires Chrome browser', 'err'); return; }
+  isListening ? stopListen() : startListen();
+}
+function startListen() {
+  isListening = true;
+  document.getElementById('voice-btn').classList.add('listening');
+  document.getElementById('voice-btn').textContent = '⏹';
+  document.getElementById('waveform').classList.add('active');
+  document.getElementById('slabel').textContent = 'Listening...';
+  setTranscript('', true);
+  try { recognition.start(); } catch(e) {}
+}
+function stopListen() {
+  isListening = false;
+  document.getElementById('voice-btn').classList.remove('listening');
+  document.getElementById('voice-btn').textContent = '🎤';
+  document.getElementById('waveform').classList.remove('active');
+  document.getElementById('slabel').textContent = 'Ready to listen';
+  try { recognition.stop(); } catch(e) {}
+}
+
+// ── TRANSCRIPT + RESPONSE ───────────────────────────────────────────────────
+function setTranscript(txt, interim) {
+  const b = document.getElementById('tbox');
+  b.textContent = txt || (interim ? '...' : 'Your speech will appear here...');
+  b.classList.toggle('on', !!txt);
+}
+function setResponse(txt, ok) {
+  const b = document.getElementById('rbox');
+  b.textContent = txt;
+  b.classList.add('show');
+  b.style.color = ok ? 'var(--accent)' : 'var(--accent3)';
+}
+
+// ── SEND COMMAND ────────────────────────────────────────────────────────────
+async function sendText(txt) {
+  setTranscript(txt, false);
+  await processCommand(txt);
+}
+
+async function processCommand(txt) {
+  if (!txt.trim()) return;
+  setResponse('Processing...', true);
+  try {
+    const res  = await fetch(`${API}/voice/command`, {
+      method : 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body   : JSON.stringify({ text: txt, language: currentLang, session_id: SESSION })
+    });
+    const data = await res.json();
+    setResponse(data.response || 'Done!', data.success);
+    if (data.cart && data.cart.items !== undefined) renderCart(data.cart);
+    if (!data.success) showToast(data.response, 'err');
+    if (data.intent === 'CONFIRM' && data.success) {
+      const oid = (data.response || '').match(/VX-[A-Z0-9]+/)?.[0]
+               || 'VX-' + Math.random().toString(36).slice(2,8).toUpperCase();
+      showModal(oid);
+    }
+  } catch(e) {
+    setResponse('Cannot reach backend. Is server running on port 8001?', false);
+    showToast('Backend offline — check your terminal', 'err');
+  }
+}
+
+// ── LOAD PRODUCTS ───────────────────────────────────────────────────────────
+async function loadProducts() {
+  try {
+    const res = await fetch(`${API}/products`);
+    allProducts = await res.json();
+    renderProducts(allProducts);
+    loadCats();
+  } catch(e) {
+    allProducts = DEMO;
+    renderProducts(DEMO);
+    buildPills(['Fruits','Vegetables','Dairy','Snacks','Beverages']);
+  }
+}
+
+async function loadCats() {
+  try {
+    const res  = await fetch(`${API}/products/categories`);
+    const cats = await res.json();
+    buildPills(cats);
+  } catch(e) {}
+}
+
+function buildPills(cats) {
+  const w = document.getElementById('cpills');
+  w.innerHTML = '<div class="cpill active" onclick="filterCat(\'\',this)">All</div>';
+  cats.forEach(c => {
+    const d = document.createElement('div');
+    d.className = 'cpill';
+    d.textContent = c;
+    d.onclick = function() { filterCat(c, this); };
+    w.appendChild(d);
+  });
+}
+
+function filterCat(cat, el) {
+  currentCat = cat;
+  document.querySelectorAll('.cpill').forEach(p => p.classList.remove('active'));
+  el.classList.add('active');
+  renderProducts(cat ? allProducts.filter(p => p.category === cat) : allProducts);
+}
+
+let st = null;
+function onSearch(val) {
+  clearTimeout(st);
+  st = setTimeout(async () => {
+    if (!val.trim()) {
+      renderProducts(currentCat ? allProducts.filter(p => p.category === currentCat) : allProducts);
+      return;
+    }
+    try {
+      const res = await fetch(`${API}/products?query=${encodeURIComponent(val)}`);
+      renderProducts(await res.json());
+    } catch(e) {
+      renderProducts(allProducts.filter(p =>
+        p.name.toLowerCase().includes(val.toLowerCase())
+      ));
+    }
+  }, 300);
+}
+
+// ── RENDER PRODUCTS ─────────────────────────────────────────────────────────
+const HOT = new Set([3,33,83,91,92,111,42,31,84]);
+const NEW = new Set([67,98,116,124,138,141]);
+
+function stars(r) {
+  const full = Math.round(r);
+  return '★'.repeat(full) + '☆'.repeat(5 - full);
+}
+
+function renderProducts(list) {
+  const g = document.getElementById('pgrid');
+  if (!list.length) {
+    g.innerHTML = '<div style="color:var(--text2);font-size:.82rem;padding:20px 0;grid-column:1/-1">No products found.</div>';
+    return;
+  }
+  g.innerHTML = list.map(p => {
+    const badge = HOT.has(p.id) ? '<span class="pbadge b-hot">🔥 Hot</span>'
+                : NEW.has(p.id) ? '<span class="pbadge b-new">✨ New</span>' : '';
+    return `
+    <div class="pcard" onclick="quickAdd(${p.id})">
+      <div class="pimg-wrap">
+        ${badge}
+        <img class="pimg" src="${p.image_url}" alt="${p.name}"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+        <div class="pemoji" style="display:none">${p.emoji}</div>
+      </div>
+      <div class="pbody">
+        <div class="prating">${stars(p.rating)} <span style="color:var(--text2);font-size:.62rem">${p.rating}</span></div>
+        <div class="pname">${p.name}</div>
+        <div class="pbrand">${p.brand}</div>
+        <div class="pfooter">
+          <div class="pprice">₹${p.price}</div>
+          <button class="padd" onclick="event.stopPropagation();quickAdd(${p.id})" title="Add to cart">+</button>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+async function quickAdd(pid) {
+  try {
+    const res  = await fetch(`${API}/cart/add`, {
+      method : 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body   : JSON.stringify({ session_id: SESSION, product_id: pid, quantity: 1 })
+    });
+    const data = await res.json();
+    if (data.cart) renderCart(data.cart);
+    showToast(data.message || 'Added!', 'ok');
+  } catch(e) { showToast('Could not add item', 'err'); }
+}
+
+// ── RENDER CART ─────────────────────────────────────────────────────────────
+function renderCart(cart) {
+  cartState = cart;
+  const items  = cart.items  || [];
+  const totals = cart.totals || {};
+  const cnt    = totals.item_count || 0;
+
+  const badge = document.getElementById('nav-cnt');
+  badge.textContent    = cnt;
+  badge.style.display  = cnt > 0 ? 'flex' : 'none';
+  document.getElementById('obtn').disabled = items.length === 0;
+
+  const box = document.getElementById('cart-items');
+  if (!items.length) {
+    box.innerHTML = `
+      <div class="cempty">
+        <div class="cempty-icon">🛒</div>
+        <div>Cart is empty</div>
+        <div style="font-size:.72rem;margin-top:4px">Speak a command or click + on a product</div>
+      </div>`;
+    document.getElementById('totals').style.display = 'none';
+    return;
+  }
+
+  box.innerHTML = items.map(item => `
+    <div class="citem">
+      <img class="cimg" src="${item.image_url}" alt="${item.name}"
+        onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+      <div class="cemoji-box" style="display:none">${item.emoji}</div>
+      <div class="cinfo">
+        <div class="cname">${item.name}</div>
+        <div class="cbrand">${item.brand}</div>
+      </div>
+      <div class="cright">
+        <div class="cprice">₹${(item.price * item.qty).toFixed(0)}</div>
+        <div class="cqty">
+          <button class="qbtn" onclick="adjQty(${item.id},-1)">−</button>
+          <span class="qnum">${item.qty}</span>
+          <button class="qbtn" onclick="adjQty(${item.id},1)">+</button>
+        </div>
+      </div>
+    </div>`).join('');
+
+  document.getElementById('totals').style.display = 'block';
+  document.getElementById('t-sub').textContent = '₹' + (totals.subtotal || 0).toFixed(2);
+  document.getElementById('t-tax').textContent = '₹' + (totals.tax      || 0).toFixed(2);
+  document.getElementById('t-tot').textContent = '₹' + (totals.total    || 0).toFixed(2);
+}
+
+async function adjQty(pid, delta) {
+  if (delta > 0) {
+    await quickAdd(pid);
+  } else {
+    const item = (cartState.items || []).find(i => i.id === pid);
+    if (!item) return;
+    if (item.qty <= 1) {
+      await removeItem(pid);
+    } else {
+      // remove then re-add (qty - 1) times
+      await fetch(`${API}/cart/remove/${SESSION}/${pid}`, { method: 'DELETE' });
+      for (let i = 0; i < item.qty - 1; i++) {
+        await fetch(`${API}/cart/add`, {
+          method:'POST', headers:{'Content-Type':'application/json'},
+          body: JSON.stringify({ session_id: SESSION, product_id: pid, quantity: 1 })
+        });
+      }
+      const res  = await fetch(`${API}/cart/${SESSION}`);
+      const data = await res.json();
+      renderCart(data);
+    }
+  }
+}
+
+async function removeItem(pid) {
+  try {
+    const res  = await fetch(`${API}/cart/remove/${SESSION}/${pid}`, { method: 'DELETE' });
+    const data = await res.json();
+    if (data.cart) renderCart(data.cart);
+  } catch(e) {}
+}
+
+async function clearCart() {
+  try {
+    await fetch(`${API}/cart/clear/${SESSION}`, { method: 'DELETE' });
+    renderCart({ items: [], totals: {} });
+    showToast('Cart cleared', 'ok');
+  } catch(e) {}
+}
+
+async function confirmOrder() {
+  try {
+    const res  = await fetch(`${API}/order/confirm`, {
+      method : 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body   : JSON.stringify({ session_id: SESSION })
+    });
+    const data = await res.json();
+    if (data.success) {
+      renderCart({ items: [], totals: {} });
+      const oid = (data.message || '').match(/VX-[A-Z0-9]+/)?.[0]
+               || 'VX-' + Math.random().toString(36).slice(2,8).toUpperCase();
+      showModal(oid);
+    } else {
+      showToast(data.message || 'Order failed', 'err');
+    }
+  } catch(e) { showToast('Backend offline', 'err'); }
+}
+
+// ── MODAL ───────────────────────────────────────────────────────────────────
+function showModal(oid) {
+  document.getElementById('modal-oid').textContent = oid;
+  document.getElementById('modal').classList.add('show');
+}
+function closeModal() {
+  document.getElementById('modal').classList.remove('show');
+}
+
+// ── TOAST ───────────────────────────────────────────────────────────────────
+function showToast(msg, type = 'ok') {
+  const w = document.getElementById('twrap');
+  const t = document.createElement('div');
+  t.className   = `toast ${type}`;
+  t.textContent = msg;
+  w.appendChild(t);
+  setTimeout(() => t.remove(), 3000);
+}
+
+// ── DEMO FALLBACK ───────────────────────────────────────────────────────────
+const DEMO = [
+  {id:1, name:'Fresh Bananas Dozen', brand:'Local Farm', price:45, category:'Fruits', emoji:'🍌', image_url:'https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400&q=80', rating:4.3, keywords:['banana']},
+  {id:2, name:'Red Apples 1kg', brand:'Himachal Fresh', price:180, category:'Fruits', emoji:'🍎', image_url:'https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400&q=80', rating:4.5, keywords:['apple']},
+  {id:15, name:'Tomatoes 1kg', brand:'Local Farm', price:40, category:'Vegetables', emoji:'🍅', image_url:'https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=400&q=80', rating:4.2, keywords:['tomato']},
+  {id:17, name:'Potatoes 1kg', brand:'UP Farm', price:30, category:'Vegetables', emoji:'🥔', image_url:'https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&q=80', rating:4.2, keywords:['potato','aloo']},
+  {id:31, name:'Amul Milk 1L', brand:'Amul', price:68, category:'Dairy', emoji:'🥛', image_url:'https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&q=80', rating:4.5, keywords:['milk','doodh']},
+  {id:83, name:'Maggi Noodles 4pk', brand:'Maggi', price:80, category:'Snacks', emoji:'🍜', image_url:'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400&q=80', rating:4.4, keywords:['maggi','noodles']},
+];
+
+// ── INIT ────────────────────────────────────────────────────────────────────
+loadProducts();
+</script>
+</body>
+</html>

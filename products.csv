@@ -1,0 +1,149 @@
+id,name,brand,price,category,keywords,emoji,image_url,description,unit,in_stock,rating
+1,Fresh Bananas Dozen,Local Farm,45,Fruits,banana|bananas|kela|fruit,🍌,https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400&q=80,Sweet ripe yellow bananas,1 dozen,True,4.3
+2,Red Apples 1kg,Himachal Fresh,180,Fruits,apple|apples|seb|red apple|fruit,🍎,https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400&q=80,Crisp Himachali red apples,1 kg,True,4.5
+3,Alphonso Mangoes 1kg,Ratnagiri Farm,350,Fruits,mango|alphonso|aam|hapus|fruit,🥭,https://images.unsplash.com/photo-1553279768-865429fa0078?w=400&q=80,Premium Alphonso mangoes,1 kg,True,4.7
+4,Papaya 1pc,Local Farm,60,Fruits,papaya|papita|fruit,🍈,https://images.unsplash.com/photo-1526318896980-cf78c088247c?w=400&q=80,Ripe orange papaya,1 pc,True,4.1
+5,Watermelon 1pc,Local Farm,120,Fruits,watermelon|tarbooz|fruit,🍉,https://images.unsplash.com/photo-1563114773-84221bd62daa?w=400&q=80,Seedless sweet watermelon,1 pc,True,4.3
+6,Grapes Green 500g,Fresh Farm,100,Fruits,grapes|green grapes|angoor|fruit,🍇,https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=400&q=80,Seedless green grapes,500 g,True,4.2
+7,Strawberries 250g,Mahabaleshwar Fresh,160,Fruits,strawberry|strawberries|berry|fruit,🍓,https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=400&q=80,Fresh red strawberries,250 g,True,4.4
+8,Pineapple 1pc,Local Farm,80,Fruits,pineapple|ananas|fruit,🍍,https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=400&q=80,Fresh ripe pineapple,1 pc,True,4.0
+9,Coconut 1pc,Kerala Farm,35,Fruits,coconut|nariyal|narikela|fruit,🥥,https://images.unsplash.com/photo-1580984969071-a8da13d82791?w=400&q=80,Fresh whole coconut,1 pc,True,4.2
+10,Lemon 6pcs,Local Farm,30,Fruits,lemon|nimbu|citrus|lime|fruit,🍋,https://images.unsplash.com/photo-1587486913049-53fc88980cfc?w=400&q=80,Fresh yellow lemons,6 pcs,True,4.1
+11,Pomegranate 2pcs,Nashik Farm,120,Fruits,pomegranate|anar|fruit,🍎,https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=400&q=80,Juicy red pomegranates,2 pcs,True,4.5
+12,Guava 500g,Local Farm,40,Fruits,guava|amrud|peru|fruit,🍈,https://images.unsplash.com/photo-1536511132770-e5058c7e8c46?w=400&q=80,Fresh green guavas,500 g,True,4.1
+13,Kiwi 6pcs,NZ Imports,200,Fruits,kiwi|kiwifruit|fruit,🥝,https://images.unsplash.com/photo-1585059895524-72359e06133a?w=400&q=80,Imported green kiwis,6 pcs,True,4.3
+14,Oranges Nagpur 1kg,Nagpur Fresh,90,Fruits,orange|narangi|santra|citrus|fruit,🍊,https://images.unsplash.com/photo-1611080626919-7cf5a9dbab12?w=400&q=80,Sweet Nagpur oranges,1 kg,True,4.4
+15,Tomatoes 1kg,Local Farm,40,Vegetables,tomato|tomatoes|tamatar|sabzi,🍅,https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=400&q=80,Vine-ripened juicy tomatoes,1 kg,True,4.2
+16,Onions 1kg,Nashik Farm,25,Vegetables,onion|onions|pyaz|kanda|sabzi,🧅,https://images.unsplash.com/photo-1590005354167-6da97870c757?w=400&q=80,Red onions from Nashik,1 kg,True,4.3
+17,Potatoes 1kg,UP Farm,30,Vegetables,potato|potatoes|aloo|alu|sabzi,🥔,https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&q=80,Fresh farm potatoes,1 kg,True,4.2
+18,Green Chilli 100g,Local Farm,20,Vegetables,chilli|green chilli|hari mirch|mirchi|sabzi,🌶,https://images.unsplash.com/photo-1588252303782-cb80119abd6d?w=400&q=80,Hot green chillies,100 g,True,4.0
+19,Spinach 250g,Fresh Farm,35,Vegetables,spinach|palak|greens|sabzi,🥬,https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=400&q=80,Fresh tender spinach,250 g,True,4.3
+20,Cauliflower 1pc,Local Farm,45,Vegetables,cauliflower|gobi|phool gobi|sabzi,🥦,https://images.unsplash.com/photo-1568584711271-6c929fb49b60?w=400&q=80,White cauliflower head,1 pc,True,4.1
+21,Broccoli 500g,Fresh Farm,80,Vegetables,broccoli|hari gobi|greens|sabzi,🥦,https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=400&q=80,Fresh green broccoli,500 g,True,4.2
+22,Carrots 500g,Ooty Farm,35,Vegetables,carrot|carrots|gajar|sabzi,🥕,https://images.unsplash.com/photo-1447175008436-054170c2e979?w=400&q=80,Crunchy fresh carrots,500 g,True,4.3
+23,Cucumber 2pcs,Local Farm,30,Vegetables,cucumber|kheera|kakdi|salad|sabzi,🥒,https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?w=400&q=80,Cool fresh cucumbers,2 pcs,True,4.1
+24,Bell Peppers 3pcs,Fresh Farm,90,Vegetables,bell pepper|capsicum|shimla mirch|sabzi,🫑,https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?w=400&q=80,Mixed colour bell peppers,3 pcs,True,4.2
+25,Lady Finger 500g,Local Farm,45,Vegetables,okra|bhindi|lady finger|sabzi,🟢,https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=400&q=80,Tender fresh okra,500 g,True,4.1
+26,Peas 500g,Fresh Farm,60,Vegetables,peas|matar|green peas|sabzi,🫛,https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=400&q=80,Fresh green peas,500 g,True,4.2
+27,Garlic 100g,Local Farm,30,Vegetables,garlic|lahsun|lasan|sabzi,🧄,https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=400&q=80,Fresh garlic bulbs,100 g,True,4.3
+28,Ginger 100g,Local Farm,25,Vegetables,ginger|adrak|adrakh|sabzi,🫚,https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=400&q=80,Fresh ginger root,100 g,True,4.2
+29,Cabbage 1pc,Local Farm,30,Vegetables,cabbage|patta gobi|sabzi,🥬,https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=400&q=80,Fresh green cabbage,1 pc,True,4.1
+30,Sweet Corn 2pcs,Fresh Farm,40,Vegetables,corn|sweet corn|makai|bhutta|sabzi,🌽,https://images.unsplash.com/photo-1597362925123-77861d3fbac7?w=400&q=80,Fresh sweet corn,2 pcs,True,4.3
+31,Amul Milk 1L,Amul,68,Dairy,milk|doodh|full cream|amul|dairy,🥛,https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&q=80,Fresh full cream milk,1 L,True,4.5
+32,Amul Butter 500g,Amul,280,Dairy,butter|makhan|amul|dairy,🧈,https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=400&q=80,Salted pasteurised butter,500 g,True,4.6
+33,Amul Ghee 500ml,Amul,580,Dairy,ghee|desi ghee|clarified butter|amul|dairy,🫙,https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=400&q=80,Pure cow ghee,500 ml,True,4.7
+34,Paneer 200g,Mother Dairy,110,Dairy,paneer|cottage cheese|chenna|dairy,🧀,https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&q=80,Fresh cottage cheese,200 g,True,4.4
+35,Amul Dahi 400g,Amul,50,Dairy,curd|dahi|yogurt|amul|dairy,🥛,https://images.unsplash.com/photo-1488477181228-c7e4bad68300?w=400&q=80,Thick set curd,400 g,True,4.4
+36,Amul Cream 200ml,Amul,90,Dairy,cream|fresh cream|amul|dairy,🥛,https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&q=80,Fresh cooking cream,200 ml,True,4.3
+37,Amul Cheese Slices 200g,Amul,180,Dairy,cheese|processed cheese|slices|amul|dairy,🧀,https://images.unsplash.com/photo-1552767059-ce182ead6c1b?w=400&q=80,Processed cheese slices,200 g,True,4.2
+38,Eggs 12pcs,Country Fresh,95,Dairy,egg|eggs|anda|dozen|dairy,🥚,https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=400&q=80,Farm fresh white eggs,12 pcs,True,4.4
+39,Greek Yogurt 400g,Epigamia,120,Dairy,greek yogurt|yogurt|curd|dahi|epigamia|dairy,🫙,https://images.unsplash.com/photo-1488477181228-c7e4bad68300?w=400&q=80,Thick creamy Greek yogurt,400 g,True,4.5
+40,Condensed Milk 400g,Amul,120,Dairy,condensed milk|milkmaid|sweet|dairy,🥛,https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&q=80,Sweetened condensed milk,400 g,True,4.5
+41,Aashirvaad Atta 5kg,Aashirvaad,280,Staples,atta|wheat flour|chakki|aashirvaad|roti|chapati,🌾,https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&q=80,Whole wheat chakki atta,5 kg,True,4.6
+42,India Gate Basmati 1kg,India Gate,120,Staples,rice|basmati|chawal|india gate|biryani,🍚,https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&q=80,Premium aged basmati,1 kg,True,4.5
+43,Sugar 1kg,Uttam,55,Staples,sugar|chini|shakkar,🍬,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80,Refined white sugar,1 kg,True,4.3
+44,Tata Salt 1kg,Tata,22,Staples,salt|namak|iodized|tata,🧂,https://images.unsplash.com/photo-1509358271058-acd22cc93898?w=400&q=80,Iodized table salt,1 kg,True,4.5
+45,Sona Masoori Rice 1kg,Lal Qilla,90,Staples,sona masoori|rice|chawal,🍚,https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&q=80,HMT Sona Masoori rice,1 kg,True,4.3
+46,Maida 1kg,Pillsbury,55,Staples,maida|all purpose flour|refined flour|baking,🍞,https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&q=80,Refined flour,1 kg,True,4.2
+47,Sooji Rava 500g,Aashirvaad,45,Staples,rava|sooji|semolina|upma,🌾,https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&q=80,Fine semolina,500 g,True,4.3
+48,Poha 500g,Patanjali,40,Staples,poha|flattened rice|chivda,🍚,https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&q=80,Thin flattened rice,500 g,True,4.2
+49,Besan 1kg,TataSampann,90,Staples,besan|gram flour|chickpea flour|kadhi,🟡,https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=400&q=80,Fine chickpea flour,1 kg,True,4.4
+50,Toor Dal 1kg,TataSampann,130,Pulses,toor dal|arhar dal|pigeon peas|dal|pulses,🫘,https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=400&q=80,Split pigeon peas,1 kg,True,4.4
+51,Moong Dal 500g,TataSampann,80,Pulses,moong dal|mung bean|yellow dal|dal|pulses,🫘,https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=400&q=80,Yellow split moong,500 g,True,4.3
+52,Urad Dal 500g,TataSampann,90,Pulses,urad dal|black gram|dosa|idli|dal|pulses,🫘,https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=400&q=80,White urad dal,500 g,True,4.3
+53,Masoor Dal 500g,TataSampann,70,Pulses,masoor dal|red lentils|lentils|dal|pulses,🫘,https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=400&q=80,Red split lentils,500 g,True,4.2
+54,Chana Dal 500g,TataSampann,75,Pulses,chana dal|bengal gram|dal|pulses,🫘,https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=400&q=80,Split Bengal gram,500 g,True,4.2
+55,Rajma 500g,Lal Qilla,100,Pulses,rajma|kidney beans|dal|pulses,🫘,https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=400&q=80,Red kidney beans,500 g,True,4.3
+56,Kabuli Chana 1kg,TataSampann,110,Pulses,chickpeas|chole|kabuli chana|dal|pulses,🫘,https://images.unsplash.com/photo-1515543237350-b3eea1ec8082?w=400&q=80,White chickpeas,1 kg,True,4.3
+57,Everest Turmeric 200g,Everest,65,Spices,turmeric|haldi|masala|spice,🟡,https://images.unsplash.com/photo-1615485500704-8e990f9900f7?w=400&q=80,Pure turmeric powder,200 g,True,4.5
+58,Everest Red Chilli 200g,Everest,75,Spices,red chilli|lal mirch|chilli powder|masala|spice,🌶,https://images.unsplash.com/photo-1588252303782-cb80119abd6d?w=400&q=80,Hot red chilli powder,200 g,True,4.4
+59,Everest Coriander 200g,Everest,55,Spices,coriander|dhania|masala|spice,🌿,https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=400&q=80,Ground coriander,200 g,True,4.4
+60,MDH Cumin Seeds 100g,MDH,50,Spices,cumin|jeera|seeds|masala|spice,🌿,https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=400&q=80,Whole cumin seeds,100 g,True,4.4
+61,MDH Garam Masala 100g,MDH,85,Spices,garam masala|masala|mixed spice|spice,🌿,https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=400&q=80,Aromatic spice blend,100 g,True,4.5
+62,Catch Black Pepper 50g,Catch,70,Spices,black pepper|kali mirch|pepper|masala|spice,⚫,https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=400&q=80,Whole black pepper,50 g,True,4.5
+63,MDH Cardamom 50g,MDH,120,Spices,cardamom|elaichi|green cardamom|masala|spice,🌿,https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=400&q=80,Green cardamom pods,50 g,True,4.6
+64,Kashmir Saffron 1g,Kashmir Online,180,Spices,saffron|kesar|zaffran|premium|spice,🌸,https://images.unsplash.com/photo-1615485500704-8e990f9900f7?w=400&q=80,Pure Kashmir saffron,1 g,True,4.7
+65,Shan Biryani Masala 60g,Shan,80,Spices,biryani masala|shan|masala|spice|biryani,🌿,https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=400&q=80,Biryani spice mix,60 g,True,4.5
+66,Fortune Sunflower Oil 1L,Fortune,160,Oils,sunflower oil|cooking oil|fortune|tel|oil,🫙,https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&q=80,Refined sunflower oil,1 L,True,4.3
+67,Figaro Olive Oil 500ml,Figaro,480,Oils,olive oil|jaitun|extra virgin|figaro|oil,🫙,https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&q=80,Extra virgin olive oil,500 ml,True,4.5
+68,Parachute Coconut Oil 500ml,Parachute,280,Oils,coconut oil|nariyal tel|parachute|oil,🫙,https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&q=80,Pure coconut oil,500 ml,True,4.4
+69,Patanjali Mustard Oil 1L,Patanjali,180,Oils,mustard oil|sarson tel|kachi ghani|oil,🫙,https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&q=80,Cold pressed mustard oil,1 L,True,4.3
+70,Saffola Gold Oil 1L,Saffola,220,Oils,saffola|heart oil|blended|cooking oil,🫙,https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&q=80,Heart-healthy blended oil,1 L,True,4.4
+71,Bisleri Water 1L,Bisleri,20,Beverages,water|mineral water|bisleri,💧,https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=400&q=80,Pure mineral water,1 L,True,4.4
+72,Nescafe Classic 200g,Nescafe,280,Beverages,coffee|nescafe|instant coffee,☕,https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=400&q=80,Instant coffee powder,200 g,True,4.5
+73,Tetley Green Tea 25bags,Tetley,150,Beverages,green tea|chai|tetley|health tea,🍵,https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80,Antioxidant green tea,25 bags,True,4.3
+74,Taj Mahal Tea 500g,Taj Mahal,350,Beverages,tea|chai|black tea|taj mahal,🍵,https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80,Premium Assam tea,500 g,True,4.6
+75,Real Orange Juice 1L,Real,99,Beverages,juice|orange juice|real|fruit juice,🧃,https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=400&q=80,100% fruit juice,1 L,True,4.2
+76,Red Bull 250ml,Red Bull,120,Beverages,energy drink|red bull|caffeine|boost,⚡,https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=400&q=80,Original energy drink,250 ml,True,4.1
+77,Tropicana Apple 1L,Tropicana,130,Beverages,apple juice|tropicana|fruit juice,🧃,https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=400&q=80,Pure apple juice,1 L,True,4.3
+78,Bournvita 500g,Cadbury,320,Beverages,bournvita|health drink|chocolate|malt,🍫,https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=400&q=80,Cocoa health drink,500 g,True,4.5
+79,Horlicks 500g,Horlicks,280,Beverages,horlicks|health drink|malt|kids,🥛,https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=400&q=80,Original malt drink,500 g,True,4.4
+80,Parle-G 800g,Parle,80,Snacks,parle g|biscuit|glucose|snack|parle,🍪,https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&q=80,Original glucose biscuits,800 g,True,4.6
+81,Lays Classic 52g,Lays,20,Snacks,lays|chips|crisps|potato chips|snack,🥔,https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=400&q=80,Classic salted chips,52 g,True,4.2
+82,Haldiram Bhujia 200g,Haldiram,60,Snacks,bhujia|namkeen|haldiram|snack,🌾,https://images.unsplash.com/photo-1563702751557-ed7a11eaeba1?w=400&q=80,Classic bikaneri bhujia,200 g,True,4.5
+83,Maggi Noodles 4pk,Maggi,80,Snacks,maggi|noodles|instant|masala|snack,🍜,https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400&q=80,Masala instant noodles,4 pks,True,4.4
+84,Lindt Dark Chocolate 100g,Lindt,220,Snacks,chocolate|dark chocolate|lindt|cocoa|snack,🍫,https://images.unsplash.com/photo-1511381939415-e44015466834?w=400&q=80,70% dark chocolate,100 g,True,4.7
+85,Pringles 107g,Pringles,180,Snacks,pringles|chips|potato|original|snack,🥔,https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=400&q=80,Original potato crisps,107 g,True,4.3
+86,Britannia Good Day 200g,Britannia,45,Snacks,good day|biscuit|butter|britannia|snack,🍪,https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=400&q=80,Butter biscuits,200 g,True,4.4
+87,Quaker Oats 1kg,Quaker,220,Breakfast,oats|oatmeal|quaker|breakfast|porridge,🥣,https://images.unsplash.com/photo-1495214783159-3503fd1b572d?w=400&q=80,Rolled oats,1 kg,True,4.5
+88,Kellogg Cornflakes 875g,Kelloggs,350,Breakfast,cornflakes|kellogg|cereal|breakfast,🥣,https://images.unsplash.com/photo-1522745731800-8d75b990c7cb?w=400&q=80,Crispy corn cereal,875 g,True,4.4
+89,Bagrry Muesli 500g,Bagrrys,280,Breakfast,muesli|granola|bagrry|breakfast,🥣,https://images.unsplash.com/photo-1495214783159-3503fd1b572d?w=400&q=80,Fruit and nut muesli,500 g,True,4.3
+90,MTR Upma Mix 200g,MTR,65,Breakfast,upma|mtr|south indian|breakfast|rava,🍚,https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&q=80,Ready-made upma mix,200 g,True,4.2
+91,Happilo Almonds 500g,Happilo,320,Dry Fruits,almonds|badam|nuts|dry fruits,🌰,https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=400&q=80,California almonds,500 g,True,4.6
+92,Happilo Cashews 500g,Happilo,480,Dry Fruits,cashews|kaju|nuts|dry fruits,🌰,https://images.unsplash.com/photo-1563702751557-ed7a11eaeba1?w=400&q=80,Whole cashew nuts,500 g,True,4.6
+93,Happilo Walnuts 500g,Happilo,520,Dry Fruits,walnuts|akhrot|brain|nuts|dry fruits,🌰,https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=400&q=80,California walnuts,500 g,True,4.5
+94,Happilo Pistachios 250g,Happilo,380,Dry Fruits,pistachios|pista|nuts|dry fruits,🌰,https://images.unsplash.com/photo-1563702751557-ed7a11eaeba1?w=400&q=80,Salted pistachios,250 g,True,4.5
+95,Dabur Honey 500g,Dabur,320,Dry Fruits,honey|shahed|natural honey|dabur,🍯,https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=400&q=80,100% pure honey,500 g,True,4.5
+96,Bayara Dates 500g,Bayara,280,Dry Fruits,dates|khajoor|medjool|dry fruits,🍬,https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?w=400&q=80,Premium Medjool dates,500 g,True,4.6
+97,Kissan Jam 500g,Kissan,120,Condiments,jam|mixed fruit jam|kissan|spread,🍓,https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=400&q=80,Mixed fruit jam,500 g,True,4.3
+98,Sundrop Peanut Butter 400g,Sundrop,320,Condiments,peanut butter|mungfali|spread|protein,🥜,https://images.unsplash.com/photo-1558618047-f4e60cef3895?w=400&q=80,Creamy peanut butter,400 g,True,4.4
+99,Britannia Brown Bread 400g,Britannia,50,Bakery,bread|wheat bread|brown bread|loaf,🍞,https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&q=80,Whole wheat bread,400 g,True,4.4
+100,Himalaya Face Wash 100ml,Himalaya,150,Personal Care,face wash|himalaya|neem|skin,🧴,https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&q=80,Neem face wash,100 ml,True,4.4
+101,Dove Shampoo 400ml,Dove,280,Personal Care,shampoo|dove|hair care,🧴,https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?w=400&q=80,Damage repair shampoo,400 ml,True,4.4
+102,Colgate Toothpaste 150g,Colgate,90,Personal Care,toothpaste|colgate|dental|teeth,🦷,https://images.unsplash.com/photo-1559327647-3b2a8d8fda1e?w=400&q=80,Total toothpaste,150 g,True,4.5
+103,Dettol Hand Wash 250ml,Dettol,120,Personal Care,hand wash|soap|dettol|antibacterial,🧼,https://images.unsplash.com/photo-1584515933487-779824d29309?w=400&q=80,Antibacterial hand wash,250 ml,True,4.5
+104,Vim Dishwash 500ml,Vim,80,Household,dish soap|vim|utensil cleaner|kitchen,🧽,https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400&q=80,Lemon dish soap,500 ml,True,4.4
+105,Lizol Floor Cleaner 1L,Lizol,180,Household,floor cleaner|lizol|disinfectant|phenyl,🧹,https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400&q=80,Floor disinfectant,1 L,True,4.4
+106,Ariel Detergent 1kg,Ariel,280,Household,detergent|ariel|washing powder|laundry,🧺,https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400&q=80,Front load detergent,1 kg,True,4.5
+107,Chicken Breast 500g,Suguna,220,Meat,chicken|breast|boneless|poultry|murgi,🍗,https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=400&q=80,Fresh boneless breast,500 g,True,4.3
+108,Chicken Curry Cut 1kg,Suguna,280,Meat,chicken curry cut|chicken pieces|murgi,🍗,https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=400&q=80,Curry cut chicken,1 kg,True,4.2
+109,McCain Fries 400g,McCain,160,Frozen,french fries|frozen fries|mccain|potato,🍟,https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&q=80,Crispy frozen fries,400 g,True,4.4
+110,Amul Ice Cream 1L,Amul,180,Frozen,ice cream|vanilla|amul|dessert|frozen,🍨,https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=400&q=80,Vanilla ice cream,1 L,True,4.5
+111,ON Whey Protein 1kg,Optimum Nutrition,2800,Health,whey protein|protein|gym|supplement|on,💪,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80,Gold standard whey,1 kg,True,4.7
+112,Limcee Vitamin C 60tabs,Limcee,120,Health,vitamin c|limcee|immunity|supplement,💊,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80,Chewable Vitamin C,60 tabs,True,4.4
+113,Pampers Diapers M 56pcs,Pampers,880,Baby Care,diapers|pampers|nappies|baby|infant,👶,https://images.unsplash.com/photo-1584582397869-24b6770c9c6b?w=400&q=80,Active baby diapers,56 pcs,True,4.5
+114,Johnson Baby Powder 200g,Johnsons,150,Baby Care,baby powder|johnson|talc|infant,👶,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80,Gentle baby powder,200 g,True,4.5
+115,Pedigree Dog Food 1.2kg,Pedigree,380,Pet Care,dog food|pedigree|pet|kibble|dog,🐕,https://images.unsplash.com/photo-1601758174114-e711c0cbaa69?w=400&q=80,Adult dry dog food,1.2 kg,True,4.4
+116,Prestige Pressure Cooker 3L,Prestige,1200,Kitchen,pressure cooker|prestige|cooker|cookware,🍲,https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80,Aluminium pressure cooker,3 L,True,4.6
+117,Wrap King Foil 10m,Wrap King,120,Kitchen,aluminium foil|silver foil|wrap|cook,🫙,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80,Heavy duty foil,10 m,True,4.2
+118,Ezee Garbage Bags 30pcs,Ezee,90,Kitchen,garbage bag|trash bag|dustbin,🗑,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80,Biodegradable bags,30 pcs,True,4.3
+119,Maggi Hot Sauce 500g,Maggi,90,Condiments,hot sauce|maggi|chilli sauce|ketchup,🫙,https://images.unsplash.com/photo-1583394293214-0b813f193fa3?w=400&q=80,Sweet chilli sauce,500 g,True,4.4
+120,Hellmanns Mayo 400g,Hellmanns,180,Condiments,mayonnaise|mayo|sandwich|spread,🫙,https://images.unsplash.com/photo-1572441713132-51c75654db73?w=400&q=80,Classic creamy mayo,400 g,True,4.3
+121,Ching Soy Sauce 200ml,Chings,80,Condiments,soy sauce|soya|chinese|ching,🫙,https://images.unsplash.com/photo-1583394293214-0b813f193fa3?w=400&q=80,Dark soy sauce,200 ml,True,4.2
+122,Happilo Raisins 500g,Happilo,220,Dry Fruits,raisins|kishmish|dry grapes|dry fruits,🍇,https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=400&q=80,Golden raisins,500 g,True,4.4
+123,Revital Multivitamin 30tabs,Revital,280,Health,multivitamin|revital|vitamin|supplement,💊,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80,Daily multivitamin,30 tabs,True,4.3
+124,WOW ACV 500ml,WOW,350,Health,acv|apple cider vinegar|wow|health|weight,🍎,https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=400&q=80,Raw ACV with mother,500 ml,True,4.5
+125,Good Knight Coil 10s,Good Knight,60,Household,mosquito coil|good knight|mosquito,🦟,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80,Mosquito coil,10 coils,True,4.3
+126,Scotties Tissue 100s,Scotties,120,Household,tissue|tissue paper|napkin,🧻,https://images.unsplash.com/photo-1584556812952-905ffd0c611a?w=400&q=80,Soft tissue paper,100 sheets,True,4.3
+127,Nivea Lotion 400ml,Nivea,350,Personal Care,body lotion|moisturizer|nivea|skin,🧴,https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&q=80,Soft skin lotion,400 ml,True,4.4
+128,Lotus Sunscreen 100ml,Lotus,350,Personal Care,sunscreen|spf 50|sun protection|lotus,🧴,https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&q=80,SPF 50 sunscreen,100 ml,True,4.3
+129,MTR Poha Mix 200g,MTR,60,Breakfast,poha|mtr|south indian|breakfast|flattened rice,🍚,https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&q=80,Instant poha mix,200 g,True,4.2
+130,Harpic Toilet Cleaner 1L,Harpic,150,Household,toilet cleaner|harpic|bathroom,🚽,https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400&q=80,Toilet bowl cleaner,1 L,True,4.4
+131,Nestle Cerelac 300g,Nestle,280,Baby Care,cerelac|baby food|nestle|infant|rice cereal,👶,https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&q=80,Infant rice cereal,300 g,True,4.5
+132,Whiskas Cat Food 85g,Whiskas,40,Pet Care,cat food|whiskas|pet|kitten|cat,🐈,https://images.unsplash.com/photo-1601758174114-e711c0cbaa69?w=400&q=80,Tuna cat food,85 g,True,4.3
+133,Frozen Peas 500g,McCain,90,Frozen,frozen peas|matar|green peas|frozen,🫛,https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=400&q=80,Frozen green peas,500 g,True,4.3
+134,Haldiram Frozen Samosa 400g,Haldiram,160,Frozen,samosa|frozen samosa|snack|haldiram,🥟,https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=400&q=80,Ready-to-fry samosas,400 g,True,4.2
+135,Complan 500g,Complan,340,Beverages,complan|health drink|protein|kids,🥛,https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=400&q=80,Complete nutrition drink,500 g,True,4.3
+136,Pillsbury Cake Mix 200g,Pillsbury,120,Bakery,cake mix|baking|chocolate cake|pillsbury,🎂,https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80,Chocolate cake mix,200 g,True,4.2
+137,English Oven White Bread,English Oven,55,Bakery,white bread|bread|loaf|sandwich,🍞,https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&q=80,Soft white bread,400 g,True,4.3
+138,RiteBite Protein Bar,RiteBite,80,Health,protein bar|energy bar|ritebite|gym,💪,https://images.unsplash.com/photo-1622484212850-eb596d769edc?w=400&q=80,High protein bar,60 g,True,4.2
+139,Rohu Fish 1kg,Fresh Catch,250,Meat,rohu|fish|machli|seafood,🐟,https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&q=80,Fresh river rohu,1 kg,True,4.1
+140,Prawns 500g,Ocean Fresh,380,Meat,prawns|shrimp|seafood|machli,🦐,https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=400&q=80,Fresh medium prawns,500 g,True,4.3
+141,Ensure Nutrition 400g,Ensure,650,Health,ensure|nutrition|supplement|protein|health drink,💪,https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&q=80,Complete adult nutrition,400 g,True,4.4
+142,Reynolds Ball Pen 10pk,Reynolds,80,Stationery,pen|ball pen|reynolds|blue pen|write,🖊,https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=400&q=80,Blue ballpoint pen set,10 pcs,True,4.4
+143,Classmate Notebook 200pg,Classmate,60,Stationery,notebook|classmate|ruled|school|study,📓,https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&q=80,Single line notebook,200 pages,True,4.3
+144,Amul Lassi 200ml,Amul,25,Dairy,lassi|yogurt drink|amul|dairy,🥛,https://images.unsplash.com/photo-1488477181228-c7e4bad68300?w=400&q=80,Sweet mango lassi,200 ml,True,4.4
+145,MTR Sambar Masala 100g,MTR,70,Spices,sambar masala|mtr|masala|spice|south indian,🌿,https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=400&q=80,Sambar spice powder,100 g,True,4.4
+146,Epigamia Greek Yogurt 400g,Epigamia,120,Dairy,greek yogurt|yogurt|curd|dahi|epigamia|dairy,🫙,https://images.unsplash.com/photo-1488477181228-c7e4bad68300?w=400&q=80,Thick creamy Greek yogurt,400 g,True,4.5
+147,Bottle Gourd 1pc,Local Farm,30,Vegetables,bottle gourd|lauki|ghia|doodhi|sabzi,🥒,https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?w=400&q=80,Fresh bottle gourd,1 pc,True,4.0
+148,Bitter Gourd 500g,Local Farm,40,Vegetables,bitter gourd|karela|sabzi,🥒,https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?w=400&q=80,Fresh bitter gourd,500 g,True,3.9
